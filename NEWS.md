@@ -1,5 +1,3 @@
-# zupmxio (development version)
-
 # zupmxio 0.1.0
 
 First release. zupmxio holds a population PK/PD model as one R object,
