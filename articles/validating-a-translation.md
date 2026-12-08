@@ -291,7 +291,7 @@ tables <- pmx_read_tables(table)
 tables
 #> <zupmxio tables> 1 subject, 1 dose and 8 observation records
 #> Prediction: `PRED`, 5 significant digits.
-#> From file1b4311a88a7b.tab.
+#> From file1dd9717f486a.tab.
 pmx_compare(tables, mrg)
 #> <zupmxio comparison> pass
 #> a: NONMEM table output, column `PRED` (5 significant digits)
