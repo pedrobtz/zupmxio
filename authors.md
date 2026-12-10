@@ -7,7 +7,7 @@
 ## Citation
 
 Source:
-[`DESCRIPTION`](https://github.com/pedrobtz/zupmxio/blob/0.1.0/DESCRIPTION)
+[`DESCRIPTION`](https://github.com/pedrobtz/zupmxio/blob/main/DESCRIPTION)
 
 Baltazar P (2026). *zupmxio: Read, Write and Check Equivalence of
 Pharmacometric Models*. R package version 0.1.0,
